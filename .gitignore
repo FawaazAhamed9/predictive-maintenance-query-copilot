@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data and model artifacts
+data/raw/
+data/interim/
+data/processed/
+training/artifacts/
+*.csv
+*.parquet
+*.zip
+*.onnx
+*.safetensors
+*.pt
+*.pth
+
+# Experiment outputs
+experiments/runs/
+reports/figures/
+reports/tables/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
