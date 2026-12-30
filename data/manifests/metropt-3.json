@@ -1,0 +1,16 @@
+{
+  "dataset": "MetroPT-3 Dataset",
+  "source": "UCI Machine Learning Repository",
+  "dataset_id": 791,
+  "source_url": "https://archive.ics.uci.edu/dataset/791/metropt%2B3%2Bdataset",
+  "download_url": "https://archive.ics.uci.edu/static/public/791/metropt%2B3%2Bdataset.zip",
+  "doi": "10.24432/C5VW3R",
+  "license": "CC BY 4.0",
+  "downloaded_at_utc": "2026-12-30T01:02:05Z",
+  "archive_file": "data/raw/metropt-3-dataset.zip",
+  "archive_sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+  "archive_contents": [
+    "Data Description_Metro.pdf",
+    "MetroPT3(AirCompressor).csv"
+  ]
+}
